@@ -1,0 +1,17 @@
+{
+  "name": "azure-f30",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Azure F30: painel OBD2 para a BMW F30 320i 2.0 turbo flex, pelo Vgate",
+  "type": "module",
+  "scripts": {
+    "monta": "node monta.mjs",
+    "teste": "node --test testes/unidade.test.js testes/f30.test.js",
+    "tela": "node monta.mjs --teste && node testes/tela-f30.mjs",
+    "confere": "eslint src testes monta.mjs",
+    "publica": "sh ferramentas/publica.sh"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
